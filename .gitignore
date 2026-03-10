@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+.env
+.venv/
+venv/
+runtime/*.json
+runtime/recordings/
+runtime/*.mp4
+runtime/*.mov
+runtime/*.avi
+

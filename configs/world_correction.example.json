@@ -1,0 +1,17 @@
+{
+  "note": "Example affine correction. Replace with your own measured mapping.",
+  "src_pred_xy_cm": [
+    [0.0, 0.0],
+    [450.0, 0.0],
+    [450.0, 400.0]
+  ],
+  "dst_true_xy_cm": [
+    [0.0, 0.0],
+    [450.0, 0.0],
+    [450.0, 400.0]
+  ],
+  "affine": [
+    [1.0, 0.0, 0.0],
+    [0.0, 1.0, 0.0]
+  ]
+}

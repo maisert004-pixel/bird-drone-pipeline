@@ -1,0 +1,25 @@
+{
+  "source": "rtsp://<stream-host>/<camera2-stream>",
+  "room_width_cm": 450.0,
+  "room_height_cm": 400.0,
+  "origin": "bottom-right",
+  "click_order": "Replace with your own calibration points",
+  "image_points": [
+    [0.0, 0.0],
+    [100.0, 0.0],
+    [100.0, 100.0],
+    [0.0, 100.0]
+  ],
+  "world_points_cm": [
+    [0.0, 0.0],
+    [450.0, 0.0],
+    [450.0, 400.0],
+    [0.0, 400.0]
+  ],
+  "status": [1, 1, 1, 1],
+  "homography": [
+    [1.0, 0.0, 0.0],
+    [0.0, 1.0, 0.0],
+    [0.0, 0.0, 1.0]
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "note": "Example residual affine correction. Replace with your own measured mapping.",
+  "src_after_xy_cm": [
+    [0.0, 0.0],
+    [450.0, 0.0],
+    [450.0, 400.0]
+  ],
+  "dst_true_xy_cm": [
+    [0.0, 0.0],
+    [450.0, 0.0],
+    [450.0, 400.0]
+  ],
+  "affine": [
+    [1.0, 0.0, 0.0],
+    [0.0, 1.0, 0.0]
+  ],
+  "fit_error_cm": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  }
+}
