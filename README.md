@@ -36,6 +36,38 @@ python3 scripts/oneclick_ground_z0.py
 python3 scripts/tello_http_endpoint.py
 ```
 
+## Inference
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Prepare before running:
+
+- Put your YOLO weight file at `models/best.pt` or pass a different `--model` path
+- Replace the example files in `configs/` with your own calibration/correction data
+- Make sure your RTSP source is available for the camera stream you want to use
+
+Run detector in `z = h` mode:
+
+```bash
+python3 scripts/oneclick_camera_to_drone_http.py
+```
+
+Run detector in `z = 0` mode:
+
+```bash
+python3 scripts/oneclick_ground_z0.py
+```
+
+Useful outputs:
+
+- `runtime/latest_xy.json`
+- `runtime/latest_xy_ground_z0.json`
+- `runtime/recordings/`
+
 ## Setup Assumptions
 
 - Camera: `iPhone 12 Pro`
